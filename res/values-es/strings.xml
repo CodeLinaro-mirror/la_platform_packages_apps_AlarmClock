@@ -46,8 +46,6 @@
     <string name="subminute">"menos de 1 minuto"</string>
     <string name="minute">"1 minuto"</string>
     <string name="minutes">"<xliff:g id="MINUTES">%s</xliff:g> minutos"</string>
-    <string name="am">"a.m."</string>
-    <string name="pm">"p.m."</string>
     <string name="every_day">"todos los días"</string>
     <string name="never">"Nunca"</string>
     <string name="day_concat">", "</string>
@@ -55,24 +53,6 @@
     <string name="error">"Alarma no establecida"</string>
     <string name="dberror">"No se ha podido establecer la alarma."</string>
     <string name="analog_gadget">"Reloj analógico"</string>
-  <string-array name="days_of_week">
-    <item>"lunes"</item>
-    <item>"martes"</item>
-    <item>"miércoles"</item>
-    <item>"jueves"</item>
-    <item>"viernes"</item>
-    <item>"sábado"</item>
-    <item>"domingo"</item>
-  </string-array>
-  <string-array name="days_of_week_short">
-    <item>"lun"</item>
-    <item>"mar"</item>
-    <item>"mié"</item>
-    <item>"jue"</item>
-    <item>"vie"</item>
-    <item>"sáb"</item>
-    <item>"dom"</item>
-  </string-array>
     <string name="settings">"Configuración"</string>
     <string name="alarm_in_silent_mode_title">"Alarma en modo silencio"</string>
     <string name="alarm_in_silent_mode_summary">"Reproducir alarma aunque el teléfono esté en modo silencio"</string>
