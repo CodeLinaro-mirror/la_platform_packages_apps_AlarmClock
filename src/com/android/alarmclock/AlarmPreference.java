@@ -50,6 +50,7 @@ public class AlarmPreference extends RingtonePreference {
             final Ringtone r = RingtoneManager.getRingtone(getContext(), alert);
             if (r != null) {
                 setSummary(r.getTitle(getContext()));
+                r.stop();
             }
         } else {
             setSummary(R.string.silent_alarm_summary);
